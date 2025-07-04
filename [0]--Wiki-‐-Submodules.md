@@ -1,5 +1,3 @@
-## Submodules
-
 ### JetsonNano
 - Main vehicle control software
 
