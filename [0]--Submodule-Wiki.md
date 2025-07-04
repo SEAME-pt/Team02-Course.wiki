@@ -4,7 +4,7 @@
 ### RaspberryPi       
 - Instrument cluster and UI
 
-### MicroController   
+### [Microcontrollers](https://github.com/SEAME-pt/Team02-MicroControllers/wiki)   
 - Arduino code for sensors/actuators
 
 ### MachineLearning   
