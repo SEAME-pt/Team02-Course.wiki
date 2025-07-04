@@ -1,15 +1,15 @@
-### JetsonNano
+### [JetsonNano](https://github.com/SEAME-pt/Team02-JetsonNano/wiki)
 - Main vehicle control software
 
-### RaspberryPi       
+### [RaspberryPi](https://github.com/SEAME-pt/Team02-RaspberryPi/wiki)       
 - Instrument cluster and UI
 
 ### [Microcontrollers](https://github.com/SEAME-pt/Team02-MicroControllers/wiki)   
-- Arduino code for sensors/actuators
+- Arduino code for sensors
 
-### MachineLearning   
+### [MachineLearning](https://github.com/SEAME-pt/Team02-MachineLearning/wiki)   
 - ML models for perception]
 
-### Dataset           
+### [Dataset](https://github.com/SEAME-pt/Team02-Dataset)
 - Dataset management and generation
 
