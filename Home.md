@@ -2,9 +2,6 @@ Welcome to the Team02-Course wiki!
 #Team02 Autonomous Vehicle Platform
 
 This repository contains the complete software stack for our autonomous vehicle platform, organized into specialized submodules.
-
-## Overview
-
 Our autonomous vehicle platform integrates multiple computing systems, sensors, and machine learning models to provide a comprehensive solution for autonomous driving research and development. The system architecture includes:
 
 - Jetson Nano for main vehicle control and autonomous capabilities
@@ -23,3 +20,19 @@ Team02-Course/
 ├── MachineLearning/    # ML models for perception
 └── Dataset/            # Dataset management and generation
 ```
+----
+
+### [JetsonNano](https://github.com/SEAME-pt/Team02-JetsonNano/wiki)
+- Main vehicle control software
+
+### [RaspberryPi](https://github.com/SEAME-pt/Team02-RaspberryPi/wiki)       
+- Instrument cluster and UI
+
+### [Microcontrollers](https://github.com/SEAME-pt/Team02-MicroControllers/wiki)   
+- Arduino code for sensors
+
+### [MachineLearning](https://github.com/SEAME-pt/Team02-MachineLearning/wiki)   
+- ML models for perception]
+
+### [Dataset](https://github.com/SEAME-pt/Team02-Dataset)
+- Dataset management and generation
