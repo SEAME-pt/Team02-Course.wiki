@@ -8,6 +8,7 @@ This document showcases all the autonomous features developed for the JetRacer, 
 
 The car maintains a safe distance from the vehicle ahead by adjusting its speed automatically.
 
+[ACC](https://github.com/SEAME-pt/Team02-Course/blob/features-readme/docs/videos/acc.gif)
 <p align="center">
   <img src="../videos/acc.gif" alt="ACC Demo" width="600"/>
 </p>
