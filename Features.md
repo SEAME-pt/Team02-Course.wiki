@@ -1,0 +1,1 @@
+This document showcases all the autonomous features developed for the JetRacer, each illustrated with a short demo GIF.
