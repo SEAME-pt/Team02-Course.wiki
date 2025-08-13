@@ -9,8 +9,8 @@ Our autonomous vehicle platform integrates multiple computing systems, sensors, 
 
 Explore the main sections of our wiki:  
 
-- [🚗 **Components**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all software modules.
-- [⚙️ **Features**](https://github.com/SEAME-pt/Team02-Course/wiki/Features) – Core capabilities and functionalities of the system.  
+- [**Components**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all software modules.
+- [**Features**](https://github.com/SEAME-pt/Team02-Course/wiki/Features) – Core capabilities and functionalities of the system.  
 
 ----
 
