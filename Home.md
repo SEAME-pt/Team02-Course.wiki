@@ -8,11 +8,9 @@ Our autonomous vehicle platform integrates multiple computing systems, sensors, 
 
 ## Pages:
 
-### [JetsonNano](https://github.com/SEAME-pt/Team02-Course/wiki/Components)
-- Components
+### [Components](https://github.com/SEAME-pt/Team02-Course/wiki/Components)
 
-### [JetsonNano](https://github.com/SEAME-pt/Team02-Course/wiki/Features)
-- Features
+### [Features](https://github.com/SEAME-pt/Team02-Course/wiki/Features)
 
 ----
 
