@@ -18,9 +18,7 @@ The car maintains a safe distance from the vehicle ahead by adjusting its speed 
 
 Keeps the car centered in its lane using lane detection and steering control.
 
-<p align="center">
-  <img src="https://github.com/SEAME-pt/Team02-Course/docs/videos/LKAS.gif?raw=true" alt="LKAS Demo" width="600"/>
-</p>
+![LKAS Demo](https://github.com/SEAME-pt/Team02-Course/blob/features-readme/docs/videos/LKAS.gif?raw=true)
 
 <p align="center">
   <img src="https://github.com/SEAME-pt/Team02-Course/docs/videos/LKAS-car.gif?raw=true" alt="LKAS Demo" width="600"/>
