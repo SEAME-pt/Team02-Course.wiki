@@ -9,15 +9,15 @@ Our autonomous vehicle platform integrates multiple computing systems, sensors, 
 
 - [**Components**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all software modules.
 - [**Features**](https://github.com/SEAME-pt/Team02-Course/wiki/Features) – Core capabilities and functionalities of the system:
-  1. [🔁 Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-adaptive-cruise-control-acc)  
-  2. [🛣️ Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-lane-keeping-assist-system-lkas)  
-  3. [🚶 Crosswalk Speed Reduction](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-crosswalk-speed-reduction)  
-  4. [🛑 Stop Sign Detection](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-stop-sign-detection)  
-  5. [🚦 Traffic Light Handling](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-traffic-light-handling)  
-  6. [🚧 Obstacle Avoidance](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-obstacle-avoidance)  
-  7. [🆘 Emergency Braking](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-emergency-braking)  
-  8. [⛔ Trajectory Feasibility Check](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-trajectory-feasibility-check)  
-  9. [🔒 Safety Conditions](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-safety-conditions)   
+  - [🔁 Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-adaptive-cruise-control-acc)  
+  - [🛣️ Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-lane-keeping-assist-system-lkas)  
+  - [🚶 Crosswalk Speed Reduction](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-crosswalk-speed-reduction)  
+  - [🛑 Stop Sign Detection](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-stop-sign-detection)  
+  - [🚦 Traffic Light Handling](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-traffic-light-handling)  
+  - [🚧 Obstacle Avoidance](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-obstacle-avoidance)  
+  - [🆘 Emergency Braking](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-emergency-braking)  
+  - [⛔ Trajectory Feasibility Check](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-trajectory-feasibility-check)  
+  - [🔒 Safety Conditions](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-safety-conditions)   
 
 
 ## Submodule Documentation Pages
