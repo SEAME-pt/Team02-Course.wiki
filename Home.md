@@ -18,7 +18,7 @@ Our autonomous vehicle platform integrates multiple computing systems, sensors, 
 - [**MicroController**](https://github.com/SEAME-pt/Team02-MicroControllers/wiki) – Arduino-based control for sensors and actuators.  
 - [**MachineLearning**](https://github.com/SEAME-pt/Team02-MachineLearning/wiki) – Lane detection, object recognition, and perception algorithms.  
 - [**Dataset**](https://github.com/SEAME-pt/Team02-Dataset/wiki) – Tools for dataset creation, preprocessing, and management.  
-- [**ADAS_SIL**](https://github.com/SEAME-pt/Team02-ADAS_SIL/wiki) – Software-in-the-Loop testing with CARLA simulator.  
+- [**ADAS_SIL**](https://github.com/SEAME-pt/Team02-ADAS_Sil/wiki) – Software-in-the-Loop testing with CARLA simulator.  
 - [**Libs**](https://github.com/SEAME-pt/Team02-Libs/wiki) – Shared libraries and utility functions.  
 
 ----
