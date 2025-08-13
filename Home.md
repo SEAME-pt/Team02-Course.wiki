@@ -6,23 +6,13 @@ This repository contains the complete software stack for our autonomous vehicle 
 Our autonomous vehicle platform integrates multiple computing systems, sensors, and machine learning models to provide a comprehensive solution for autonomous driving research and development. The system architecture includes:
 
 
-## Wiki Links:
+## Pages:
 
-### [JetsonNano](https://github.com/SEAME-pt/Team02-JetsonNano/wiki)
-- Main vehicle control software
+### [JetsonNano](https://github.com/SEAME-pt/Team02-Course/wiki/Components)
+- Components
 
-### [RaspberryPi](https://github.com/SEAME-pt/Team02-RaspberryPi/wiki)       
-- Instrument cluster and UI
-
-### [Microcontrollers](https://github.com/SEAME-pt/Team02-MicroControllers/wiki)   
-- Arduino code for sensors
-
-### [MachineLearning](https://github.com/SEAME-pt/Team02-MachineLearning/wiki)   
-- ML models for perception
-
-### [Dataset](https://github.com/SEAME-pt/Team02-Dataset)
-- Dataset management and generation
-
+### [JetsonNano](https://github.com/SEAME-pt/Team02-Course/wiki/Features)
+- Features
 
 ----
 
