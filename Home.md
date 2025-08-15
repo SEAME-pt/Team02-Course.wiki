@@ -29,3 +29,7 @@ Our autonomous vehicle platform integrates multiple computing systems, sensors, 
 - [**Dataset**](https://github.com/SEAME-pt/Team02-Dataset/wiki) – Tools for dataset creation, preprocessing, and management.  
 - [**ADAS_SIL**](https://github.com/SEAME-pt/Team02-ADAS_SIL/wiki) – Software-in-the-Loop testing with CARLA simulator.  
 - [**Libs**](https://github.com/SEAME-pt/Team02-Libs/wiki) – Shared libraries and utility functions.  
+
+
+---
+
