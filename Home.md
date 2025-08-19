@@ -1,13 +1,15 @@
-**Welcome to the Team02-MobilityMatrix Wiki Pages**  
-> Part of [SEA:ME](https://seame.space) program — *Software Engineering in Automotive & Mobility Ecosystems*
+> **Part of [SEA:ME](https://seame.space) program — Software Engineering in Automotive & Mobility Ecosystems**
 
-##  Team02 – MobilityMatrix Overview  
+> This is the wiki Home page for the Team02-Course repo, this is the face of our project and central hub for wiki links.
+
+# Welcome to the Team02 or MobilityMatrix SEA:ME ProjectWiki Pages.
+**Overview**
+
 This repository powers our **full-stack autonomous vehicle platform**—integrating embedded systems, sensors, instrumentation, and perception modules into a cohesive solution for autonomous driving research.
 
 ---
 
 ## Documentation Pages
-
 - [**Components**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all software modules.
 - [**Features**](https://github.com/SEAME-pt/Team02-Course/wiki/Features) – Core capabilities and functionalities of the system:
   - [🔁 Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-adaptive-cruise-control-acc)  
