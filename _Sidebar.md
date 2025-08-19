@@ -1,5 +1,5 @@
 
-- [Main Repo Wiki](https://github.com/SEAME-pt/Team02-Course/wiki)
+- [**Home Repo Wiki Page**](https://github.com/SEAME-pt/Team02-Course/wiki)
 
 - [JetsonNano](https://github.com/SEAME-pt/Team02-JetsonNano/wiki)
 - [RaspberryPi](https://github.com/SEAME-pt/Team02-RaspberryPi/wiki)
