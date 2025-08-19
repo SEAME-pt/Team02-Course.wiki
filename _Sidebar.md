@@ -5,7 +5,7 @@
 ----
 [RaspberryPi](https://github.com/SEAME-pt/Team02-RaspberryPi/wiki)
 ---
-[MicroController](https://github.com/SEAME-pt/Team02-MicroControllers/wiki)
+[MicroControllers](https://github.com/SEAME-pt/Team02-MicroControllers/wiki)
 ---
 [MachineLearning](https://github.com/SEAME-pt/Team02-MachineLearning/wiki)
 ---
@@ -14,3 +14,4 @@
 [ADAS_SIL](https://github.com/SEAME-pt/Team02-ADAS_SIL/wiki)
 ---
 [Libs](https://github.com/SEAME-pt/Team02-Libs/wiki)
+___
