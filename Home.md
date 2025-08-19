@@ -1,9 +1,10 @@
+**Welcome to the Team02-MobilityMatrix Wiki Pages**  
+> Part of [SEA:ME](https://seame.space) program — *Software Engineering in Automotive & Mobility Ecosystems*
 
+##  Team02 – MobilityMatrix Overview  
+This repository powers our **full-stack autonomous vehicle platform**—integrating embedded systems, sensors, instrumentation, and perception modules into a cohesive solution for autonomous driving research.
 
-Welcome to the Team02-Course wiki! Autonomous Vehicle Platform.
-
-This repository contains the complete software stack for our autonomous vehicle platform, organized into specialized submodules.
-Our autonomous vehicle platform integrates multiple computing systems, sensors, and machine learning models to provide a comprehensive solution for autonomous driving research and development.
+---
 
 ## Documentation Pages
 
@@ -47,4 +48,10 @@ Team02-Course/
 ├── ADAS_SIL/           # A Software-in-the-Loop (SIL) testing environment
 └── Libs/               # Dataset management and generation
 ```
+
+> Click to know more about [SEA:ME](https://seame.space)
+
+> A master-level curriculum empowering developers with practical, peer-driven expertise in embedded systems, autonomous driving, and mobility ecosystems.
+
+
 
