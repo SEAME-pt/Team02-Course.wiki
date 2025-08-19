@@ -1,4 +1,5 @@
-**Wiki Links**
+### **Wiki Links**
+
 [**Home Repo Page**](https://github.com/SEAME-pt/Team02-Course/wiki)
 ---
 [JetsonNano](https://github.com/SEAME-pt/Team02-JetsonNano/wiki)
