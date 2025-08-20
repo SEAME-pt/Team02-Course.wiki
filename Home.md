@@ -1,14 +1,9 @@
-> **Part of [SEA:ME](https://seame.space) program — Software Engineering in Automotive & Mobility Ecosystems**
-
 > Currently at Team02-Course repo, this is the face of our project and our central wiki hub.
 
 ## Welcome to SEA:ME Project Wiki.
 
 This repository powers our **full-stack autonomous vehicle platform**—integrating embedded systems, sensors, instrumentation, and perception modules into a cohesive solution for autonomous driving research.
 
-- **ID:** Team02
-- **CodeName:** MobilityMatrix
-- **TeamMembers:** 
 
 ---
 
@@ -54,7 +49,6 @@ Team02-Course/
 └── Libs/               # Dataset management and generation
 ```
 
-> Click to know more about [SEA:ME](https://seame.space) A master-level curriculum empowering developers with practical, peer-driven expertise in embedded systems, autonomous driving, and mobility ecosystems.
 
 
 
