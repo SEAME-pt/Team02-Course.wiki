@@ -1,6 +1,6 @@
 > **Part of [SEA:ME](https://seame.space) program — Software Engineering in Automotive & Mobility Ecosystems**
 
-> Currently at Team02-Course repo, this is the face of our project and central hub for wiki links.
+> Currently at Team02-Course repo, this is the face of our project and our central wiki hub.
 
 ## Welcome to SEA:ME Project Wiki.
 
