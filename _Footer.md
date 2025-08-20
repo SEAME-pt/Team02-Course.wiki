@@ -1,7 +1,7 @@
-* Click to know more about [SEA:ME](https://seame.space)
+### Click to know more about [SEA:ME](https://seame.space)
 A master-level curriculum empowering developers with practical, peer-driven expertise in embedded systems, autonomous driving, and mobility ecosystems.
 
-#### Submodules wiki Links
+**wiki Links:**
 - [JetsonNano](https://github.com/SEAME-pt/Team02-JetsonNano/wiki)
 - [RaspberryPi](https://github.com/SEAME-pt/Team02-RaspberryPi/wiki)
 - [MicroController](https://github.com/SEAME-pt/Team02-MicroControllers/wiki)
