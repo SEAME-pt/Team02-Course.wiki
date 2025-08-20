@@ -9,3 +9,6 @@ A master-level curriculum empowering developers with practical, peer-driven expe
 - [Dataset](https://github.com/SEAME-pt/Team02-Dataset/wiki)
 - [ADAS_SIL](https://github.com/SEAME-pt/Team02-ADAS_SIL/wiki)
 - [Libs](https://github.com/SEAME-pt/Team02-Libs/wiki)
+
+
+Ver a utilidade do footer tipo este em determinadas paginas e da sidebar tambem.
