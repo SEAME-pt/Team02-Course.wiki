@@ -1,4 +1,4 @@
-### JetsonNano
+### [JetsonNano](https://github.com/SEAME-pt/Team02-JetsonNano/wiki)
 
 Contains all the code running on the Jetson Nano, which serves as the main computing platform for the vehicle. Includes:
 
@@ -8,13 +8,17 @@ Contains all the code running on the Jetson Nano, which serves as the main compu
 - Autonomous driving capabilities
 - Hardware abstraction layers
 
-### RaspberryPi
+___
+
+### [RaspberryPi](https://github.com/SEAME-pt/Team02-RaspberryPi/wiki)
 
 Contains code for the Raspberry Pi, which manages the instrument cluster and user interfaces:
 
 - Dashboard displays
 
-### MicroController
+___
+
+### [MicroControllers](https://github.com/SEAME-pt/Team02-MicroControllers/wiki)
 
 Arduino-based software for hardware-level interactions:
 
@@ -22,12 +26,16 @@ Arduino-based software for hardware-level interactions:
 - Lighting control systems
 - Real-time sensor processing
 
-### MachineLearning
+___
+
+### [MachineLearning](https://github.com/SEAME-pt/Team02-MachineLearning/wiki)
 
 Machine learning models and algorithms for autonomous perception:
 
 - Lane detection models
 - Object detection and classification
+
+___
 
 ### [Dataset](https://github.com/SEAME-pt/Team02-Dataset/wiki)
 
