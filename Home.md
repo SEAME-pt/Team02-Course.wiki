@@ -15,7 +15,7 @@ This repository powers our **full-stack autonomous vehicle platform**—integrat
   - [Obstacle Avoidance](https://github.com/SEAME-pt/Team02-Course/wiki/Obstacle-Avoidance) k
   - [Emergency Braking](#)   
   - [Trajectory Feasibility Check](#)   
-  - [Safety Conditions](#)   
+  - [Safety Conditions](https://github.com/SEAME-pt/Team02-Course/wiki/Safety-Conditions) K
 
 ## Submodule Documentation Pages
 
