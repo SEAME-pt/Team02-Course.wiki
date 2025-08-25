@@ -1,35 +1,4 @@
 
-
-## 🛑 Stop Sign Detection
-
-Detects stop signs and makes a full stop before continuing.
-
-<p align="center">
-  <img src="https://github.com/SEAME-pt/Team02-Course/blob/main/docs/videos/stop-sign.gif?raw=true" alt="Stop Sign Demo" width="600"/>
-</p>
-
----
-
-## 🚦 Traffic Light Handling
-
-Recognizes traffic light colors and responds accordingly (stop on red, go on green).
-
-<p align="center">
-  <img src="https://github.com/SEAME-pt/Team02-Course/blob/main/docs/videos/traffic-lights.gif?raw=true" alt="Traffic Lights Demo" width="600"/>
-</p>
-
----
-
-## 🚧 Obstacle Avoidance
-
-Avoids static or dynamic obstacles on the road while keeping the lane.
-
-<p align="center">
-  <img src="https://github.com/SEAME-pt/Team02-Course/blob/main/docs/videos/obstacle-avoidance.gif?raw=true" alt="Obstacle Avoidance Demo" width="600"/>
-</p>
-
----
-
 ## 🆘 Emergency Braking
 
 Performs an emergency stop when a sudden obstacle is detected.
@@ -48,19 +17,3 @@ Prevents the car from taking a path that is geometrically impossible or dangerou
   <img src="https://github.com/SEAME-pt/Team02-Course/blob/main/docs/videos/trajectory-impossible.gif?raw=true" alt="Trajectory Feasibility Demo" width="600"/>
 </p>
 
----
-
-## 🔒 Safety Conditions
-
-Ensures basic safety rules are always respected.
-
-<p align="center">
-  <img src="https://github.com/SEAME-pt/Team02-Course/blob/main/docs/videos/safety-conditions.gif?raw=true" alt="Safety Conditions Demo" width="600"/>
-</p>
-
----
-
-## 📌 Notes
-
-- All features were tested in a controlled environment using the JetRacer.
-- CAN protocol was used for communication between perception, control modules and UI instrument cluster.
