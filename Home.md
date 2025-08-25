@@ -5,21 +5,21 @@
 This repository powers our **full-stack autonomous vehicle platform**—integrating embedded systems, sensors, instrumentation, and perception modules into a cohesive solution for autonomous driving research.
 
 
-## Documentation Pages
-- [**Components**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all software modules.
-- [**Features**](https://github.com/SEAME-pt/Team02-Course/wiki/Features) – Core capabilities and functionalities of the system:
-  - [🔁 Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-adaptive-cruise-control-acc)  
-  - [🛣️ Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-lane-keeping-assist-system-lkas)  
-  - [🚶 Crosswalk Speed Reduction](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-crosswalk-speed-reduction)  
-  - [🛑 Stop Sign Detection](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-stop-sign-detection)  
-  - [🚦 Traffic Light Handling](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-traffic-light-handling)  
-  - [🚧 Obstacle Avoidance](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-obstacle-avoidance)  
-  - [🆘 Emergency Braking](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-emergency-braking)  
-  - [⛔ Trajectory Feasibility Check](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-trajectory-feasibility-check)  
-  - [🔒 Safety Conditions](https://github.com/SEAME-pt/Team02-Course/wiki/Features#-safety-conditions)   
-
+## Features Visual Demonstration
+- [**Features:**](https://github.com/SEAME-pt/Team02-Course/wiki/Features)
+  - [Adaptive Cruise Control (ACC)](#)   
+  - [Lane Keeping Assist System (LKAS)](#)    
+  - [Crosswalk Speed Reduction](#)   
+  - [Stop Sign Detection](#)   
+  - [Traffic Light Handling](#)   
+  - [Obstacle Avoidance](#)   
+  - [Emergency Braking](#)   
+  - [Trajectory Feasibility Check](#)   
+  - [Safety Conditions](#)   
 
 ## Submodule Documentation Pages
+
+- [**Components Resumed**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all software modules.
 
 | Submodule                                                                 | Description                                                                 |
 |---------------------------------------------------------------------------|-----------------------------------------------------------------------------|
