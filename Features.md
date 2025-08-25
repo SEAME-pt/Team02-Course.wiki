@@ -2,22 +2,9 @@
 
 This document showcases all the autonomous features developed for the JetRacer, each illustrated with a short demo GIF available on the respective page link.
 
----
 - Adaptive Cruise Control (ACC)
----
+- Lane Keeping Assist System (LKAS)
 
-## 🛣️ Lane Keeping Assist System (LKAS)
-
-Keeps the car centered in its lane using lane detection and steering control.
-
-<p align="center">
-  <img src="https://github.com/SEAME-pt/Team02-Course/blob/main/docs/videos/LKAS.gif?raw=true" alt="LKAS Demo" width="600"/>
-</p>
-
-
-<p align="center">
-  <img src="https://github.com/SEAME-pt/Team02-Course/blob/main/docs/videos/LKAS-car.gif?raw=true" alt="LKAS Demo" width="600"/>
-</p>
 
 ---
 
