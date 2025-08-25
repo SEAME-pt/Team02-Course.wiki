@@ -1,7 +1,7 @@
 
 **Emergency Braking**
 
-**Objective:** Performs an emergency stop when a sudden obstacle is detected.
+**Objective:** Perform an emergency stop when a sudden obstacle is detected.
 
 ___
 
