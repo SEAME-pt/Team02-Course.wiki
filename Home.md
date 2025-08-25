@@ -5,7 +5,7 @@ This repository powers our **full-stack autonomous vehicle platform**—integrat
 
 ## Submodule Documentation Pages
 
-[**Project Components Resumed**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all the project modules with a small description.
+> [**Project Components**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all the project modules with a small description.
 
 | Submodule                                                                 | Description                                                                 |
 |---------------------------------------------------------------------------|-----------------------------------------------------------------------------|
