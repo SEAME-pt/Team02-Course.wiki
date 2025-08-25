@@ -12,7 +12,7 @@ This repository powers our **full-stack autonomous vehicle platform**—integrat
   - [Crosswalk Speed Reduction](https://github.com/SEAME-pt/Team02-Course/wiki/Crosswalk-Speed-Reduction) k
   - [Stop Sign Detection](https://github.com/SEAME-pt/Team02-Course/wiki/Stop-Sign-Detection)   k
   - [Traffic Light Handling](https://github.com/SEAME-pt/Team02-Course/wiki/Traffic-Light-Handling) k
-  - [Obstacle Avoidance](#)   
+  - [Obstacle Avoidance](https://github.com/SEAME-pt/Team02-Course/wiki/Obstacle-Avoidance) k
   - [Emergency Braking](#)   
   - [Trajectory Feasibility Check](#)   
   - [Safety Conditions](#)   
