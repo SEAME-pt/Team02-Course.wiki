@@ -28,7 +28,7 @@ This repository powers our **full-stack autonomous vehicle platform**—integrat
   - [Traffic Light Handling](https://github.com/SEAME-pt/Team02-Course/wiki/Traffic-Light-Handling)
   - [Obstacle Avoidance](https://github.com/SEAME-pt/Team02-Course/wiki/Obstacle-Avoidance)
   - [Emergency Braking](https://github.com/SEAME-pt/Team02-Course/wiki/Emergency-Braking)   
-  - [Trajectory Feasibility Check](#)   
+  - [Trajectory Feasibility Check](https://github.com/SEAME-pt/Team02-Course/wiki/Trajectory-Feasibility-Check)   
   - [Safety Conditions](https://github.com/SEAME-pt/Team02-Course/wiki/Safety-Conditions)
 
 ## Repo Structure
