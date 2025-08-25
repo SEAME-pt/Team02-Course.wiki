@@ -7,9 +7,9 @@ This repository powers our **full-stack autonomous vehicle platform**—integrat
 
 ## Features Visual Demonstration
 - **Features:**
-  - [Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Adaptive-Cruise-Control-%E2%80%90-ACC) ok   
-  - [Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Lane-Keeping-Assist-System-(LKAS)) ok  
-  - [Crosswalk Speed Reduction](#)
+  - [Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Adaptive-Cruise-Control-%E2%80%90-ACC) k   
+  - [Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Lane-Keeping-Assist-System-(LKAS)) k  
+  - [Crosswalk Speed Reduction](https://github.com/SEAME-pt/Team02-Course/wiki/Crosswalk-Speed-Reduction) k
   - [Stop Sign Detection](#)   
   - [Traffic Light Handling](#)   
   - [Obstacle Avoidance](#)   
