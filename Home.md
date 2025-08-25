@@ -17,9 +17,9 @@ This repository powers our **full-stack autonomous vehicle platform**—integrat
 | [**ADAS_SIL**](https://github.com/SEAME-pt/Team02-ADAS_SIL/wiki)          | Software-in-the-Loop testing with CARLA simulator.                          |
 | [**Libs**](https://github.com/SEAME-pt/Team02-Libs/wiki)                  | Shared libraries and utility functions.                                     |
 
----
 
-## Project Features Highlights
+
+## Features Demonstrations:
 
   - [Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Adaptive-Cruise-Control-%E2%80%90-ACC)
   - [Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Lane-Keeping-Assist-System-(LKAS))
