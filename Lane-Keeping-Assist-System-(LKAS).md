@@ -1,4 +1,4 @@
-# Lane Keeping Assist System (LKAS)
+**Lane Keeping Assist System (LKAS)**
 
 **Objective:** Keeping the car centered in its lane using lane detection and steering control.
 
