@@ -5,7 +5,7 @@
 This repository powers our **full-stack autonomous vehicle platform**—integrating embedded systems, sensors, instrumentation, and perception modules into a cohesive solution for autonomous driving research.
 
 
-## Features Visual Demonstration
+## Visual Demonstrations
 - **Features:**
   - [Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Adaptive-Cruise-Control-%E2%80%90-ACC) k   
   - [Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Lane-Keeping-Assist-System-(LKAS)) k  
