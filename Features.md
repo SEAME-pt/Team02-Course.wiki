@@ -1,17 +1,9 @@
-# 🚗 JetRacer Driving Features
+# JetRacer Driving Features 
 
-This document showcases all the autonomous features developed for the JetRacer, each illustrated with a short demo GIF.
+This document showcases all the autonomous features developed for the JetRacer, each illustrated with a short demo GIF available on the respective page link.
 
 ---
-
-## 🔁 Adaptive Cruise Control (ACC)
-
-The car maintains a safe distance from the vehicle ahead by adjusting its speed automatically.
-
-<p align="center">
-  <img src="https://github.com/SEAME-pt/Team02-Course/blob/main/docs/videos/acc.gif?raw=true" alt="ACC Demo" width="600"/>
-</p>
-
+- Adaptive Cruise Control (ACC)
 ---
 
 ## 🛣️ Lane Keeping Assist System (LKAS)
