@@ -3,19 +3,6 @@
 Welcome to SEA:ME Project Wiki.
 This repository powers our **full-stack autonomous vehicle platform**—integrating embedded systems, sensors, instrumentation, and perception modules into a cohesive solution for autonomous driving research.
 
-
-## Visual Demonstrations
-- **Features:**
-  - [Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Adaptive-Cruise-Control-%E2%80%90-ACC) k   
-  - [Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Lane-Keeping-Assist-System-(LKAS)) k  
-  - [Crosswalk Speed Reduction](https://github.com/SEAME-pt/Team02-Course/wiki/Crosswalk-Speed-Reduction) k
-  - [Stop Sign Detection](https://github.com/SEAME-pt/Team02-Course/wiki/Stop-Sign-Detection)   k
-  - [Traffic Light Handling](https://github.com/SEAME-pt/Team02-Course/wiki/Traffic-Light-Handling) k
-  - [Obstacle Avoidance](https://github.com/SEAME-pt/Team02-Course/wiki/Obstacle-Avoidance) k
-  - [Emergency Braking](#)   
-  - [Trajectory Feasibility Check](#)   
-  - [Safety Conditions](https://github.com/SEAME-pt/Team02-Course/wiki/Safety-Conditions) K
-
 ## Submodule Documentation Pages
 
 - [**Components Resumed**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all software modules.
@@ -32,6 +19,17 @@ This repository powers our **full-stack autonomous vehicle platform**—integrat
 
 ---
 
+## Visual Demonstrations
+- **Features:**
+  - [Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Adaptive-Cruise-Control-%E2%80%90-ACC) k   
+  - [Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Lane-Keeping-Assist-System-(LKAS)) k  
+  - [Crosswalk Speed Reduction](https://github.com/SEAME-pt/Team02-Course/wiki/Crosswalk-Speed-Reduction) k
+  - [Stop Sign Detection](https://github.com/SEAME-pt/Team02-Course/wiki/Stop-Sign-Detection)   k
+  - [Traffic Light Handling](https://github.com/SEAME-pt/Team02-Course/wiki/Traffic-Light-Handling) k
+  - [Obstacle Avoidance](https://github.com/SEAME-pt/Team02-Course/wiki/Obstacle-Avoidance) k
+  - [Emergency Braking](#)   
+  - [Trajectory Feasibility Check](#)   
+  - [Safety Conditions](https://github.com/SEAME-pt/Team02-Course/wiki/Safety-Conditions) K
 
 ## Repo Structure
 
