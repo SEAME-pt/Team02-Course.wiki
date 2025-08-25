@@ -5,6 +5,20 @@ Welcome to SEA:ME Project Wiki.
 
 This repository powers our **full-stack autonomous vehicle platform**—integrating embedded systems, sensors, instrumentation, and perception modules into a cohesive solution for autonomous driving research.
 
+
+## Features Demonstrations:
+
+  - [Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Adaptive-Cruise-Control-%E2%80%90-ACC)
+  - [Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Lane-Keeping-Assist-System-(LKAS))
+  - [Crosswalk Speed Reduction](https://github.com/SEAME-pt/Team02-Course/wiki/Crosswalk-Speed-Reduction)
+  - [Stop Sign Detection](https://github.com/SEAME-pt/Team02-Course/wiki/Stop-Sign-Detection)
+  - [Traffic Light Handling](https://github.com/SEAME-pt/Team02-Course/wiki/Traffic-Light-Handling)
+  - [Obstacle Avoidance](https://github.com/SEAME-pt/Team02-Course/wiki/Obstacle-Avoidance)
+  - [Emergency Braking](https://github.com/SEAME-pt/Team02-Course/wiki/Emergency-Braking)   
+  - [Trajectory Feasibility Check](https://github.com/SEAME-pt/Team02-Course/wiki/Trajectory-Feasibility-Check)   
+  - [Safety Conditions](https://github.com/SEAME-pt/Team02-Course/wiki/Safety-Conditions)
+
+
 > [**Components**](https://github.com/SEAME-pt/Team02-Course/wiki/Components)
 >> Resumed Overview of all the project modules.
 
@@ -20,20 +34,6 @@ This repository powers our **full-stack autonomous vehicle platform**—integrat
 | [**Dataset**](https://github.com/SEAME-pt/Team02-Dataset/wiki)            | Tools for dataset creation, preprocessing, and management.                  |
 | [**ADAS_SIL**](https://github.com/SEAME-pt/Team02-ADAS_SIL/wiki)          | Software-in-the-Loop testing with CARLA simulator.                          |
 | [**Libs**](https://github.com/SEAME-pt/Team02-Libs/wiki)                  | Shared libraries and utility functions.                                     |
-
-
-
-## Features Demonstrations:
-
-  - [Adaptive Cruise Control (ACC)](https://github.com/SEAME-pt/Team02-Course/wiki/Adaptive-Cruise-Control-%E2%80%90-ACC)
-  - [Lane Keeping Assist System (LKAS)](https://github.com/SEAME-pt/Team02-Course/wiki/Lane-Keeping-Assist-System-(LKAS))
-  - [Crosswalk Speed Reduction](https://github.com/SEAME-pt/Team02-Course/wiki/Crosswalk-Speed-Reduction)
-  - [Stop Sign Detection](https://github.com/SEAME-pt/Team02-Course/wiki/Stop-Sign-Detection)
-  - [Traffic Light Handling](https://github.com/SEAME-pt/Team02-Course/wiki/Traffic-Light-Handling)
-  - [Obstacle Avoidance](https://github.com/SEAME-pt/Team02-Course/wiki/Obstacle-Avoidance)
-  - [Emergency Braking](https://github.com/SEAME-pt/Team02-Course/wiki/Emergency-Braking)   
-  - [Trajectory Feasibility Check](https://github.com/SEAME-pt/Team02-Course/wiki/Trajectory-Feasibility-Check)   
-  - [Safety Conditions](https://github.com/SEAME-pt/Team02-Course/wiki/Safety-Conditions)
 
 ## Repo Structure
 
