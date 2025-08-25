@@ -1,22 +1,4 @@
-# JetRacer Driving Features 
 
-This document showcases all the autonomous features developed for the JetRacer, each illustrated with a short demo GIF available on the respective page link.
-
-- Adaptive Cruise Control (ACC)
-- Lane Keeping Assist System (LKAS)
-
-
----
-
-## 🚶 Crosswalk Speed Reduction
-
-Automatically reduces speed when approaching a pedestrian crosswalk.
-
-<p align="center">
-  <img src="https://github.com/SEAME-pt/Team02-Course/blob/main/docs/videos/crosswalk-speed-reduction.gif?raw=true" alt="Crosswalk Speed Reduction Demo" width="600"/>
-</p>
-
----
 
 ## 🛑 Stop Sign Detection
 
