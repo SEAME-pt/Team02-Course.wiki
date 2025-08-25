@@ -3,9 +3,10 @@
 Welcome to SEA:ME Project Wiki.
 This repository powers our **full-stack autonomous vehicle platform**—integrating embedded systems, sensors, instrumentation, and perception modules into a cohesive solution for autonomous driving research.
 
-## Submodule Documentation Pages
+[**Project Components**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all the project modules with a small description.
 
-> [**Project Components**](https://github.com/SEAME-pt/Team02-Course/wiki/Components) – Overview of all the project modules with a small description.
+
+## Submodule Documentation Pages
 
 | Submodule                                                                 | Description                                                                 |
 |---------------------------------------------------------------------------|-----------------------------------------------------------------------------|
