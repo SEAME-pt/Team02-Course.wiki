@@ -18,7 +18,7 @@ It integrates real-time telemetry, persistent trip storage, and an intuitive mob
 
 ---
 
-## ⚡ Technical Highlights
+## Technical Highlights
 
 - **Framework:** Qt 6 (QML + C++)
 - **Cross-Platform Targets:** Windows, macOS, Linux, Android, Android Automotive OS, iOS
@@ -36,7 +36,7 @@ It integrates real-time telemetry, persistent trip storage, and an intuitive mob
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```bash
 DigitalTripBook/
