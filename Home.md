@@ -36,7 +36,7 @@ This repository powers our **full-stack autonomous vehicle platform**—integrat
 
 | Module                                                                 | Description                                                                 |
 |---------------------------------------------------------------------------|-----------------------------------------------------------------------------|
-|[**Digital Trip Book**](https://github.com/SEAME-pt/Team02-Course/wiki/Digital-TripBook)| cross-platform vehicle trip logging app built with Qt 6 (QML + C++) |
+|[**Digital Trip Book**](https://github.com/SEAME-pt/Team02-Course/wiki/Digital-TripBook)| A cross-platform vehicle trip logging app built with Qt 6 (QML + C++) |
 
 ## Repo Structure
 
